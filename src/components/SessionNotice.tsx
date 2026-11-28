@@ -20,8 +20,16 @@ export function SessionNotice({
       onPointerDown={(e) => e.stopPropagation()}
     >
       <span className="session-notice__text">
-        This board is local-session only — nothing is saved yet. Star the
-        repository to follow future updates.
+        This board is local-session only — nothing is saved yet.{' '}
+        <a
+          href="https://github.com/ejrad/StringTheories"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="session-notice__link"
+        >
+          Star the repository
+        </a>{' '}
+        to follow future updates.
       </span>
       <button
         type="button"
