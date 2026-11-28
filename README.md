@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
-  <font size="6"><b>This app is very self explanatory.</b></font><br />
-  <font size="5"><b>It also does not save any data.</b></font>
+  <big><big><big><b>This app is very self explanatory.</b></big></big></big><br />
+  <big><big><b>It also does not save any data.</b></big></big><br />
+  <big><big><a href="https://ejrad.github.io/StringTheories/">https://ejrad.github.io/StringTheories/</a></big></big>
 </p>
