@@ -635,6 +635,16 @@ export function App() {
         />
       )}
 
+      <a
+        href="https://ejrad.github.io/resume"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="watermark"
+        onPointerDown={(e) => e.stopPropagation()}
+      >
+        Ernest Raday
+      </a>
+
       {items.length === 0 && (
         <div className="empty-board-hint" aria-hidden="true">
           <div className="empty-board-hint__box">
