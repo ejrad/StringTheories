@@ -55,13 +55,6 @@ export function Toolbar({
   return (
     <>
       <header className="toolbar" onPointerDown={(e) => e.stopPropagation()}>
-        <div className="toolbar__brand">
-          <span className="toolbar__dot" />
-          <span className="toolbar__title">Case Board</span>
-        </div>
-
-        <div className="toolbar__divider" />
-
         <input
           ref={fileInputRef}
           type="file"

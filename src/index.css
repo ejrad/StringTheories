@@ -364,28 +364,6 @@ body,
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.42);
 }
 
-.toolbar__brand {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 0 4px;
-}
-
-.toolbar__dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: #dc2626;
-  box-shadow: 0 0 8px rgba(220, 38, 38, 0.8);
-}
-
-.toolbar__title {
-  font-size: 0.88rem;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  color: #f8efe4;
-}
-
 .toolbar__divider {
   width: 1px;
   height: 20px;
