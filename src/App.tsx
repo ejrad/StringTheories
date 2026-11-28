@@ -636,10 +636,20 @@ export function App() {
       )}
 
       <a
+        href="https://github.com/ejrad/StringTheories"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="watermark watermark--left"
+        onPointerDown={(e) => e.stopPropagation()}
+      >
+        GitHub
+      </a>
+
+      <a
         href="https://ejrad.github.io/resume"
         target="_blank"
         rel="noopener noreferrer"
-        className="watermark"
+        className="watermark watermark--right"
         onPointerDown={(e) => e.stopPropagation()}
       >
         Ernest Raday

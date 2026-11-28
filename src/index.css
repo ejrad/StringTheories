@@ -631,7 +631,6 @@ body,
 
 .watermark {
   position: fixed;
-  right: 16px;
   bottom: 14px;
   z-index: 6500;
   padding: 4px 9px;
@@ -645,6 +644,14 @@ body,
   text-decoration: none;
   backdrop-filter: blur(6px);
   transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.watermark--left {
+  left: 16px;
+}
+
+.watermark--right {
+  right: 16px;
 }
 
 .watermark:hover {
